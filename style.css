@@ -691,3 +691,36 @@ span {
   width: 100%;
   font-size: 1.6rem;
 }
+/* ===== TOMBOL TEMA ===== */
+.theme-btn {
+  font-size: 2.2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 2rem;
+  color: var(--text-color);
+}
+body.light-mode {
+  --bg-color: #ffffff;
+  --second-bg-color: #f1f1f5;
+  --text-color: #1f242d;
+}
+body.light-mode .contact-left {
+  background: #fff;
+  border: 1px solid #ddd;
+}
+body.light-mode .contact-left > p {
+  color: #555;
+}
+body.light-mode .contact-detail {
+  background: #f1f1f5;
+}
+body.light-mode .contact-container form .input-box input,
+body.light-mode .contact-container form textarea {
+  background: #fff !important;
+  border: 1px solid #ddd !important;
+  color: #1f242d !important;
+}
+body.light-mode .navbar {
+  background: #fff;
+}
