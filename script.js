@@ -73,3 +73,18 @@ document.querySelectorAll('.read-more-btn').forEach(button => {
     }
   });
 });
+
+// ===== TOMBOL TEMA GELAP / TERANG =====
+const themeBtn = document.getElementById('theme-toggle');
+if (themeBtn) {
+  if (localStorage.getItem('theme') === 'light') {
+    document.body.classList.add('light-mode');
+    themeBtn.textContent = '☀️';
+  }
+  themeBtn.addEventListener('click', () => {
+    document.body.classList.toggle('light-mode');
+    const isLight = document.body.classList.contains('light-mode');
+    themeBtn.textContent = isLight ? '☀️' : '🌙';
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+  });
+                            }
