@@ -88,3 +88,32 @@ if (themeBtn) {
     localStorage.setItem('theme', isLight ? 'light' : 'dark');
   });
                             }
+
+// ===== TOMBOL BAHASA PIL PINK =====
+let tombolBahasa = document.createElement("button");
+tombolBahasa.innerText = "ID | EN";
+document.querySelector(".header").appendChild(tombolBahasa);
+
+tombolBahasa.style.background = "#f41d73";
+tombolBahasa.style.color = "white";
+tombolBahasa.style.border = "none";
+tombolBahasa.style.padding = "0.8rem 1.6rem";
+tombolBahasa.style.borderRadius = "2rem";
+tombolBahasa.style.fontSize = "1.4rem";
+tombolBahasa.style.fontWeight = "700";
+tombolBahasa.style.cursor = "pointer";
+tombolBahasa.style.marginLeft = "1rem";
+
+let lagiInggris = false;
+let homeP = document.querySelector(".home-content p");
+let homePAsli = homeP.innerText;
+
+tombolBahasa.onclick = function() {
+  lagiInggris = !lagiInggris;
+  tombolBahasa.innerText = lagiInggris ? "EN | ID" : "ID | EN";
+  if (lagiInggris) {
+    homeP.innerText = "I am a 10th grade student with high learning spirit and interest in digital creativity.";
+  } else {
+    homeP.innerText = homePAsli;
+  }
+};
