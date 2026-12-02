@@ -625,3 +625,69 @@ span {
 @media (max-width: 768px) {
   .contact-container { flex-direction: column; }
 }
+/* CONTACT - VERSI CANTIK */
+.contact-container {
+  gap: 3rem !important;
+}
+.contact-left {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 2rem;
+  padding: 3rem;
+}
+.contact-left h3 {
+  font-size: 2.6rem !important;
+  color: var(--main-color);
+}
+.contact-left > p {
+  font-size: 1.5rem !important;
+  color: #ccc;
+}
+.contact-detail {
+  background: rgba(255,255,255,0.06);
+  padding: 1.2rem 1.5rem;
+  border-radius: 1.2rem;
+  margin-bottom: 1.2rem !important;
+}
+.contact-detail i {
+  font-size: 2.4rem !important;
+  background: var(--main-color);
+  color: white !important;
+  width: 4.5rem;
+  height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.contact-detail span {
+  font-size: 1.2rem !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.contact-detail p {
+  font-size: 1.5rem !important;
+  font-weight: 600;
+}
+.contact-social {
+  gap: 1rem !important;
+  flex-wrap: wrap;
+}
+.contact-social a {
+  background: var(--main-color);
+  color: white !important;
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  font-size: 1.4rem !important;
+  font-weight: 600;
+}
+.contact-container form .input-box input,
+.contact-container form textarea {
+  background: #2a2f3a !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+}
+.contact-container form .btn {
+  width: 100%;
+  font-size: 1.6rem;
+}
