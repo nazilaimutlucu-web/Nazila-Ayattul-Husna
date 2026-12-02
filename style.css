@@ -604,3 +604,24 @@ span {
         margin-top: 2rem;
     }
 }
+.contact-container {
+  display: flex;
+  gap: 4rem;
+  max-width: 100rem;
+  margin: 0 auto;
+  align-items: flex-start;
+  text-align: left;
+}
+.contact-left { flex: 1; }
+.contact-left h3 { font-size: 3rem; margin-bottom: 1rem; }
+.contact-left > p { font-size: 1.6rem; margin-bottom: 3rem; }
+.contact-detail { display: flex; gap: 1.5rem; align-items: center; margin-bottom: 2rem; }
+.contact-detail i { font-size: 3rem; color: var(--main-color); }
+.contact-detail span { font-size: 1.4rem; color: #aaa; }
+.contact-detail p { font-size: 1.7rem; }
+.contact-social { display: flex; gap: 2rem; margin-top: 3rem; }
+.contact-social a { font-size: 1.6rem; color: var(--text-color); }
+.contact-container form { flex: 1; margin: 0; }
+@media (max-width: 768px) {
+  .contact-container { flex-direction: column; }
+}
